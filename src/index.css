@@ -1,9 +1,60 @@
+body {
+  font-family: Arial;
+}
+
+#root {
+  margin: 20px;
+}
+
+.welcome h1 {
+  font-size: 32px;
+}
+
+.welcome p {
+  font-size: 16px;
+}
+
+.welcome button {
+  margin-top: 10px;
+}
+
+.scoreboard h2 {
+  display: inline-block;
+  margin-right: 30px;
+  font-size: 20px;
+}
+
+.game-over {
+  font-weight: bold;
+}
+
+button {
+  padding: 8px 16px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.field {
+  display: block;
+  margin-top: 20px;
+}
 
 .hole {
+  width: 150px;
+  height: 150px;
   background: url("/hole.png") no-repeat center/contain;
+  display: inline-block;
+  margin: 5px;
+  position: relative;
 }
 
 .mole {
+  position: absolute;
+  width: 100%;
+  height: 100%;
   background-image: url("/mole.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  cursor: pointer;
 }
-
